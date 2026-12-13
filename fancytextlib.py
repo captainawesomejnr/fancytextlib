@@ -59,7 +59,7 @@ class Cursor:
 class Screen:
     @staticmethod
     def CLEAR():
-        print("\x1b[2J\x1b[H", end="", flush=True) # Added flush=True
+        print("\x1b[3J\x1b[2J\x1b[H", end="", flush=True)
     @staticmethod
     def CLRSCRL():
         print("\x1b[3J", end="", flush=True)       # Added flush=True
