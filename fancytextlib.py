@@ -49,8 +49,13 @@ class Style:
     
     RESET      = "\x1b[0m"     # Turns off EVERYTHING (colors + fonts)
 
-
-
+class Cursor:
+    UP       = "\x1b[1A"  # Moves cursor up one line
+    DOWN     = "\x1b[1B"  # Moves cursor down one line
+    RIGHT    = "\x1b[1C"  # Moves cursor right one column
+    LEFT     = "\x1b[1D"  # Moves cursor left one column
+    HOME     = "\x1b[H"   # Moves cursor to home position (top-left corner)
+    END      = "\x1b[F"   # Moves cursor to end position (bottom-left corner)
 class Screen:
     CLEAR   = print("\x1b[2J\x1b[H")  # Clears screen and moves cursor to home position
     CLRSCRL = print("\x1b[3J")
